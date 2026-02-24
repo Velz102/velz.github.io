@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Velz | VR Developer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#302e2e;color:#fff;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(#fff 1px,transparent 1px);background-size:50px 50px;opacity:.1;z-index:-1}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:rgba(0,0,0,.4)}
+nav h1{color:purple}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+nav a:hover{color:violet}
+.hero{height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero h2{font-size:72px;color:purple;text-shadow:0 0 25px purple}
+.hero p{opacity:.8;font-size:20px;margin-top:10px}
+.btn{margin-top:30px;padding:15px 35px;background:purple;border-radius:12px;color:#fff;text-decoration:none}
+.btn:hover{background:violet}
+.section{padding:80px 20px;text-align:center}
+.section h3{color:purple;margin-bottom:25px}
+.card{max-width:600px;margin:20px auto;padding:30px;background:#1f1d1d;border-radius:15px}
+footer{text-align:center;padding:25px;background:rgba(0,0,0,.5);opacity:.7}
+</style>
+</head>
+<body>
+<nav>
+<h1>VELZ</h1>
+<div>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+<section class="hero">
+<h2>VELZ</h2>
+<p>VR Developer • GTAG Fan Games</p>
+<a class="btn" href="#">Join My Discord</a>
+</section>
+<section id="about" class="section">
+<h3>About Me</h3>
+<div class="card">I make VR multiplayer games inspired by Gorilla Tag, focused on movement and fun.</div>
+</section>
+<section id="projects" class="section">
+<h3>Projects</h3>
+<div class="card">🔥 Upcoming VR PvP Game</div>
+<div class="card">🎮 Custom GTAG Movement System</div>
+</section>
+<section id="contact" class="section">
+<h3>Contact</h3>
+<div class="card">Discord: velz<br>YouTube: coming soon</div>
+</section>
+<footer>© 2026 Velz</footer>
+</body>
+</html>
